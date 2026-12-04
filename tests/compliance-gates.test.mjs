@@ -47,6 +47,16 @@ test('AIF product page includes the approved SEBI registration wording', async (
   )
 })
 
+test('AIF product page includes the client service contact below the registration wording', async () => {
+  const page = await readFile(aifProductPagePath, 'utf8')
+  const registrationWording = page.indexOf('Solidarity Advisors Private Limited acts as the investment manager')
+  const contactWording = page.indexOf('Please reach out to us for more information')
+
+  assert.notEqual(registrationWording, -1)
+  assert.ok(contactWording > registrationWording)
+  assert.match(page, /href="mailto:clientservice@solidarity\.in"/)
+})
+
 test('dialogs expose required WCAG modal behavior', async () => {
   const [gate, styles] = await Promise.all([
     readFile(gatePath, 'utf8'),
