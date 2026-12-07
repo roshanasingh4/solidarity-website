@@ -8,6 +8,13 @@ export interface QuarterlyLetter {
 
 export const quarterlyLetters: QuarterlyLetter[] = [
   {
+    title: "Letters to Partners- H1FY27",
+    url: "/wp-content/uploads/2026/12/Solidarity-H1-FY27-Letter-to-Partners-7-Dec-2026.pdf",
+    quarter: "H1",
+    date: "H1 FY27",
+    year: "2027"
+  },
+  {
     title: "Letter to Partners- Q4FY26",
     url: "/wp-content/uploads/dev/z5hlE8BhEAju71bnv3DefQygG1GYNl4iyDZyVFk7.pdf",
     quarter: "Q4",
