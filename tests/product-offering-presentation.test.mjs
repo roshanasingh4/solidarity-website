@@ -24,6 +24,6 @@ test('Product Offering links accessibly to the approved December presentation', 
   assert.equal(pdf.subarray(0, 8).toString('ascii'), '%PDF-1.7')
   assert.equal(
     createHash('sha256').update(pdf).digest('hex'),
-    '207f94a8fb983a2c06226aa1bb3107028aa6de3d2bcf59c983992e7ced6d1baf',
+    '8ca39c403dff2355cdbe568c8723ce8aed8da6b931440fef4859babb65c9f57c',
   )
 })
