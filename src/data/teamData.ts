@@ -58,13 +58,6 @@ const teamMembers: TeamMember[] = [
     bio: 'Dinesh is a CA Final candidate. Prior to joining Solidarity, he worked with Aditya Birla Capital and Ventura Securities In PMS Operations domain. In his spare time, he loves playing Cricket, traveling, and spending time with family & friends.',
   },
   {
-    slug: 'sanyam-shah',
-    name: 'Sanyam Shah',
-    role: 'Analyst',
-    photo: '/assets/team/Sanyam.jpg',
-    bio: 'After completing the Finbridge program from Finnacle, Sanyam joined Solidarity as an intern and transitioned into a full-time role. He has completed his graduation and cleared CFA Level 1, with plans to pursue the remaining levels. Outside of work, he enjoys gaming and playing cricket.',
-  },
-  {
     slug: 'zahra-patel',
     name: 'Zahra Patel',
     role: 'Analyst',
